@@ -26,7 +26,7 @@ Primeiro projeto de portfólio em análise de dados, feito em Excel com uma base
 ## Ferramentas e funções utilizadas
 
 * **Tabelas estruturadas** do Excel para organizar as bases de produtos e vendas.
-* **Funções:** `SOMA`, `SOMASE`, `SOMASES`, `CONT.SES`, `CONT.VALORES`, `PROCV` e `PROCX` (busca de preço, categoria e dados de estoque no cadastro).
+* **Funções:** `SOMA`, `SOMASE`, `SOMASES`, `CONT.SES`, `CONT.VALORES` e `PROCX` (busca de preço, categoria e dados de estoque no cadastro).
 * **Tabelas dinâmicas** para resumir faturamento e quantidade por produto e por categoria.
 * **Cálculos de análise:** participação (%), percentual acumulado (curva ABC) e valor parado em estoque (estoque atual x valor unitário).
 * **Gráficos:** barras, barras empilhadas, pizza e gráfico combinado (colunas + linha em eixo secundário) para o Pareto.
